@@ -15,6 +15,11 @@ Coletânea de vários autores, organizada por Joel Beversluis, que reúne ensaio
 * [Cristianismo afro-americano](https://github.com/cyprianscafe/religioes-abraamicas/blob/main/cristianismo/movimentos/daniels-cristianismo-afro-americano.md) - por **David D. Daniels**
 * [Cristianismo hoje](https://github.com/cyprianscafe/religioes-abraamicas/blob/main/cristianismo/analise/hessel-cristianismo-hoje.md) - por **Dieter T. Hessel**
 
+### Unitario-universalismo
+
+* **[Igreja Unitaria-Universalista: Uma história de diversidade e abertura](https://github.com/cyprianscafe/novos-movimentos-religiosos/blob/main/unitario-universalista/johnson-igreja-unitaria-universalista.md)** - por **David A. Johnson**
+
+
 <p align="center">✧✧✧</p>
 
 ## Hinduísmo
