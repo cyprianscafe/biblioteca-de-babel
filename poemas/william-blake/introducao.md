@@ -86,6 +86,20 @@
 
 <p align="center">✧✧✧</p>
 
+### Notas
+
+4: _Palavra Sagrada_: Cristo, que aqui — tal como em *O Paraíso Perdido*, de Milton — descobre a queda de Adão no Éden.
+
+5: _árvores antigas_: cf. Gên. 3:8.
+
+6: _Alma_: não Adão ou Eva, mas a Terra feminina (em hebraico, *adamah*) da qual Adão foi feito (Gên. 2:7). Para Blake, é a separação do ser humano em relação ao mundo não humano que constitui o aspecto essencial da queda.
+
+11: _ó Terra, retorna!_: cf. Jr 22,29 e Is 21,12.
+
+16: _Afastar-se_: A alusão refere-se à rotação da Terra esférica, afastando-se da luz (cf. "_Mad Song_").
+
+19: _margem aquosa_: cf. Jó 38,11.
+
 ---
 
 <details>
