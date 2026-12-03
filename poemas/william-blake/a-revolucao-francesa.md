@@ -97,7 +97,7 @@
   <summary>Tags e outras nerdices</summary>
   
   ### Dados de Arquivo
-  - **Formato do Material:** Poema Íntegro
+  - **Formato do Material:** Trecho de poema
   - **Período Histórico:** 1791
   - **Autor:** **William Blake**
   - **Manuscrito de Origem:** _The French Revolution. Book the First_
