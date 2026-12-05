@@ -38,6 +38,12 @@ Coletânea de vários autores, organizada por Joel Beversluis, que reúne ensaio
 
 <p align="center">✧✧✧</p>
 
+## Shintoismo
+
+* [Shintoísmo: Um Retrato](https://github.com/cyprianscafe/tradicoes-leste-asiaticas/blob/main/shinto/hirai-shintoismo-um-retrato.md) - por **Naofusa Hirai**
+
+<p align="center">✧✧✧</p>
+
 ## Teosofia
 
 * [Teosofia: Um Retrato](https://github.com/cyprianscafe/ars-oculta/blob/main/teosofia/algeo-teosofia-um-retrato.md) - por **John Algeo**
