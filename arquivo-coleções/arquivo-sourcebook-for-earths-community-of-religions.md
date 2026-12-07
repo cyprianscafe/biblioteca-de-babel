@@ -8,6 +8,10 @@ Coletânea de vários autores, organizada por Joel Beversluis, que reúne ensaio
 
 * [A Emergência de Matreya](https://github.com/cyprianscafe/dharmicas-indicas/blob/main/budismo/buddhas/leach-emergencia-de-maitreya.md) - por **Monte Leach**
 
+### Zen
+
+* [Zen](https://github.com/cyprianscafe/dharmicas-indicas/blob/main/budismo/zen/zen-BC.md)
+
 <p align="center">✧✧✧</p>
 
 ## Cristianismo
