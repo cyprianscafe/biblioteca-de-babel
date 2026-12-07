@@ -58,4 +58,4 @@ Coletânea de vários autores, organizada por Joel Beversluis, que reúne ensaio
 ## Teosofia
 
 * [Teosofia: Um Retrato](https://github.com/cyprianscafe/ars-oculta/blob/main/teosofia/algeo-teosofia-um-retrato.md) - por **John Algeo**
-* [Escola Arcana](https://github.com/cyprianscafe/ars-oculta/blob/main/teosofia/derivados/escola-arcana.md)
+* [Escola Arcana](https://github.com/cyprianscafe/ars-oculta/blob/main/teosofia/escola-arcana/escola-arcana.md)
