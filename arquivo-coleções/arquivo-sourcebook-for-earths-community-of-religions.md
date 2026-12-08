@@ -46,6 +46,7 @@ Coletânea de vários autores, organizada por Joel Beversluis, que reúne ensaio
 ## Nativas
 
 * [Espiritualidade dos nativos americanos](https://github.com/cyprianscafe/indigenas-xamanicas/blob/main/america-do-norte/staffanson-espiritualidade-dos-nativos-americanos.md) - por **Robert Staffanson**
+* [Xamãs de Plático](https://github.com/cyprianscafe/indigenas-xamanicas/blob/main/america-do-norte/conselhos-e-resolucoes/xamas-de-plastico.md)
 
 <p align="center">✧✧✧</p>
 
