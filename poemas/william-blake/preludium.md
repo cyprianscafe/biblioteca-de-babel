@@ -113,7 +113,7 @@
   <summary>Tags e outras nerdices</summary>
   
   ### Dados de Arquivo
-  - **Formato do Material:** Poema Íntegro
+  - **Formato do Material:** Trecho de poema
   - **Período Histórico:** 1793
   - **Autor:** **William Blake**
   - **Manuscrito de Origem:** _America, A Prophecy_
