@@ -37,6 +37,12 @@ Coletânea de vários autores, organizada por Joel Beversluis, que reúne ensaio
 
 <p align="center">✧✧✧</p>
 
+## Judaísmo
+
+* [Judaísmo: Um Retrato](https://github.com/cyprianscafe/religioes-abraamicas/blob/main/judaismo/bronstein-judaismo-um-retrato.md) - por **Rabino Herbert Bronstein**
+
+<p align="center">✧✧✧</p>
+
 ## Nativas
 
 * [Espiritualidade dos nativos americanos](https://github.com/cyprianscafe/indigenas-xamanicas/blob/main/america-do-norte/staffanson-espiritualidade-dos-nativos-americanos.md) - por **Robert Staffanson**
